@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="252" viewBox="0 0 1200 252" role="img" aria-labelledby="heading">
+  <title id="heading">C2Ascend · 昇腾算子优化社区</title>
+  <defs>
+    <linearGradient id="field" x2="1" y2="0.3">
+      <stop stop-color="#071729"/>
+      <stop offset="1" stop-color="#102c4a"/>
+    </linearGradient>
+    <linearGradient id="blue">
+      <stop stop-color="#5d83ff" stop-opacity="0"/>
+      <stop offset=".33" stop-color="#6095ff"/>
+      <stop offset="1" stop-color="#81abff"/>
+    </linearGradient>
+    <linearGradient id="jade">
+      <stop stop-color="#39dec1" stop-opacity="0"/>
+      <stop offset=".42" stop-color="#43decc"/>
+      <stop offset="1" stop-color="#92f5d4"/>
+    </linearGradient>
+    <pattern id="points" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#90b7db" opacity=".32"/>
+    </pattern>
+    <path id="lower" d="M470 124 C650 -130 756 380 1010 114 S1220 -40 1270 20" stroke="url(#blue)"/>
+    <path id="upper" d="M470 264 C730 284 684 -80 929 78 S1125 76 1280 -52" stroke="url(#jade)"/>
+    <g id="pair">
+      <use xlink:href="#lower"/>
+      <use xlink:href="#upper"/>
+    </g>
+  </defs>
+  <rect width="1200" height="252" fill="url(#field)"/>
+  <rect x="520" width="680" height="252" fill="url(#points)"/>
+  <g fill="none" stroke-width="2">
+    <use xlink:href="#pair" opacity=".98"/>
+    <use xlink:href="#pair" y="6" opacity=".90"/>
+    <use xlink:href="#pair" y="12" opacity=".84"/>
+    <use xlink:href="#pair" y="18" opacity=".78"/>
+    <use xlink:href="#pair" y="24" opacity=".72"/>
+    <use xlink:href="#pair" y="30" opacity=".66"/>
+    <use xlink:href="#pair" y="36" opacity=".60"/>
+    <use xlink:href="#pair" y="42" opacity=".54"/>
+    <use xlink:href="#pair" y="48" opacity=".48"/>
+    <use xlink:href="#pair" y="54" opacity=".42"/>
+    <use xlink:href="#pair" y="60" opacity=".36"/>
+    <use xlink:href="#pair" y="66" opacity=".30"/>
+    <use xlink:href="#pair" y="72" opacity=".24"/>
+  </g>
+  <text x="58" y="130" font-size="88" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" letter-spacing="-3" fill="#f3f8ff">C2Ascend</text>
+  <text x="62" y="190" font-size="34" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" letter-spacing="5" fill="#92eedc">昇腾算子优化社区</text>
+</svg>

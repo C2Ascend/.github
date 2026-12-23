@@ -12,4 +12,6 @@ C2Ascend 专注于昇腾 NPU 上的 AI 推理算子优化。开发者可以从�
 
 可以先看 [Z-Image 的 QK 归一化](https://github.com/C2Ascend/c2ascend-omnikernel/blob/main/docs/operators/zimage_qk_rmsnorm.md)，比较直接读取切片和先复制再计算两种写法的耗时。
 
+欢迎分享你在昇腾上的复测结果，尤其是 QKV 打包和视频帧补零。请在[复测报告](https://github.com/C2Ascend/c2ascend-omnikernel/issues/new?template=performance.yml)中附上输入形状、设备型号、软件版本和复现命令。
+
 [浏览算子目录](https://github.com/C2Ascend/c2ascend-omnikernel#算子目录) · [在昇腾上复测](https://github.com/C2Ascend/c2ascend-omnikernel/blob/main/docs/verification.md#ascend) · [反馈问题](https://github.com/C2Ascend/c2ascend-omnikernel/issues)

@@ -2,9 +2,7 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/C2Ascend/.github/main/profile/partners.png" alt="C²Flow 驭算智能与光明实验室" width="520"></p>
 
-<p align="center"><strong>上海国创驭算</strong> 与 <strong>深圳光明实验室</strong> 联合发布</p>
-
-C2Ascend 专注于昇腾 NPU 上的 AI 推理算子优化。开发者可以从一个算子开始，阅读代码、验证精度，并在自己的设备上比较不同实现的耗时。
+C2Ascend 由 **上海国创驭算智能人工智能科技有限公司** 与 **深圳光明实验室** 联合发布，专注于昇腾 NPU 上的 AI 推理算子优化。开发者可以从一个算子开始，阅读代码、验证精度，并在自己的设备上比较不同实现的耗时。
 
 ## 首发项目 · [c2ascend-omnikernel](https://github.com/C2Ascend/c2ascend-omnikernel)
 
